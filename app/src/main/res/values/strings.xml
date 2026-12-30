@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Крупная дата</string>
+    <string name="widget_description">Большой виджет с сегодняшней датой и днём недели</string>
+</resources>
